@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vesperfall · Podgląd zbroi</title>
+  <link rel="stylesheet" href="../src/style.css">
+  <script type="importmap">{"imports":{"three":"../node_modules/three/build/three.module.js","three/addons/":"../node_modules/three/examples/jsm/"}}</script>
+  <script defer src="../src/armor-model-files.js"></script>
+  <script defer src="../src/armor-models.js"></script>
+  <script defer src="../src/icon-catalog.js"></script>
+  <script defer src="../src/equipment.js"></script>
+  <script defer src="armor-preview.js"></script>
+  <script type="module" src="../src/model-viewer.js"></script>
+  <script defer src="../src/models.js"></script>
+</head>
+<body><main class="model-lab">
+  <div class="section-kicker">Vesperfall</div><h1>Podgląd zbroi</h1>
+  <p>Wybierz zbroję i płeć postaci. Podgląd nie zmienia zapisu gry.</p>
+  <div class="lab-controls">
+    <label>Zbroja<select id="armor-select"></select></label>
+    <label>Płeć<select id="gender-select"><option value="male">Mężczyzna</option><option value="female">Kobieta</option></select></label>
+    <label>Ulepszenie<select id="rank-select"><option value="0">+0</option><option value="1">+1</option><option value="2">+2</option><option value="3">+3</option><option value="4">+4</option><option value="5">+5</option><option value="6">+6</option><option value="7">+7</option><option value="8">+8</option><option value="9">+9</option></select></label>
+  </div>
+  <div class="lab-view" id="armor-preview"></div><p id="armor-info" class="muted"></p>
+</main></body></html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vesperfall — Przegląd modeli</title>
+  <link rel="stylesheet" href="../src/style.css">
+  <script type="importmap">
+    {"imports":{"three":"../node_modules/three/build/three.module.js","three/addons/":"../node_modules/three/examples/jsm/"}}
+  </script>
+  <script defer src="../src/models.js"></script>
+  <script type="module" src="../src/model-viewer.js"></script>
+  <script defer src="model-preview.js"></script>
+</head>
+<body>
+  <main class="model-lab">
+    <div class="section-kicker">Vesperfall</div>
+    <h1>Przegląd modeli</h1>
+    <div class="lab-controls">
+      <label class="field"><span class="field-label">Klasa</span><select id="lab-class">
+        <option value="warrior">Wojownik</option><option value="assassin">Ninja</option>
+        <option value="knight">Drakan</option><option value="mystic">Mag</option>
+      </select></label>
+      <label class="field"><span class="field-label">Płeć</span><select id="lab-gender">
+        <option value="male">Mężczyzna</option><option value="female">Kobieta</option>
+      </select></label>
+    </div>
+    <div id="lab-view" class="lab-view"></div>
+    <p class="muted">Przeciągnij model, aby go obrócić. Podgląd nie zmienia zapisu gry.</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,17 @@
+const assert = require('node:assert/strict');
+const idle = require('../server/idle.js');
+const hero = idle.createHero();
+assert.equal(idle.setMode(hero,'UNKNOWN'),false);
+for (let i=0;i<100;i++) idle.step(hero,()=>0);
+assert.ok(hero.exp > 0 || hero.level > 1);
+assert.ok(hero.gold > 0);
+assert.equal(idle.setMode(hero,'DESTROY_METINS'),true);
+for (let i=0;i<150;i++) idle.step(hero,()=>0);
+assert.ok(hero.loot['Odłamek żywiołu'] > 0);
+assert.equal(idle.setMode(hero,'FISHING'),true);
+const x = hero.x;
+for (let i=0;i<150;i++) idle.step(hero,()=>0);
+assert.equal(hero.x,idle.WORLD.waterX);
+assert.ok(hero.loot['Złota ryba'] > 0);
+assert.ok(Number.isFinite(x));
+console.log('Pętla idle: OK');

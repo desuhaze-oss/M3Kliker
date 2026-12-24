@@ -1,0 +1,17 @@
+{
+  "name": "vesperfall",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "node tests/progression.test.js && node tests/skills.test.js && node tests/models.test.js && node tests/equipment.test.js && node tests/armor-models.test.js && node tests/armor-appearance.test.js && node tests/armor-surface.test.js && node tests/refinement.test.js && node tests/idle.test.js && node tests/exp-areas.test.js && node tests/sandbox.test.js && node tests/database-init.test.js",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.27.0",
+    "three": "0.188.0",
+    "ws": "^8.23.4"
+  }
+}

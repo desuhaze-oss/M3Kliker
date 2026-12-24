@@ -1,0 +1,4841 @@
+{
+  "folders": {
+    "ETC": {
+      ".dds": 557,
+      ".mse": 384,
+      ".tga": 246,
+      ".mde": 60,
+      ".jpg": 31,
+      ".msf": 33,
+      ".msenv": 42,
+      ".txt": 7,
+      ".gr2": 14,
+      ".msm": 7,
+      ".msa": 7,
+      ".mega": 1,
+      ".wdp": 4,
+      ".sub": 851
+    },
+    "item": {
+      ".tga": 2611,
+      ".dds": 126,
+      ".sub": 112,
+      ".py": 1,
+      ".db": 1,
+      ".msm": 2271,
+      ".txt": 2,
+      ".gr2": 165
+    },
+    "locale": {
+      ".txt": 45,
+      ".tga": 205,
+      "": 2,
+      ".mse": 4,
+      ".py": 23,
+      ".jpg": 15,
+      ".sub": 135,
+      ".dds": 23,
+      ".gr2": 22,
+      ".msa": 5,
+      ".msm": 1
+    },
+    "PC": {
+      ".py": 1,
+      ".py~": 2,
+      ".dds": 631,
+      ".gr2": 580,
+      ".msa": 416,
+      ".jpg": 8,
+      ".mse": 306,
+      ".mde": 10,
+      ".msf": 34,
+      ".tga": 1,
+      ".msk": 63,
+      ".bmp": 1,
+      ".ifl": 1
+    },
+    "pc1": {
+      ".dds": 622,
+      ".gr2": 550,
+      ".msa": 344,
+      ".mde": 19,
+      ".mse": 262,
+      ".tga": 4,
+      ".jpg": 5,
+      ".msf": 24,
+      ".msk": 54,
+      ".py~": 1
+    },
+    "pc2": {
+      ".py": 2,
+      ".dds": 429,
+      ".gr2": 574,
+      ".msm": 2,
+      ".msa": 425,
+      ".msk": 63,
+      ".mse": 16,
+      ".jpg": 5,
+      ".bmp": 1
+    },
+    "pc3": {
+      ".msm": 2,
+      ".dds": 468,
+      ".gr2": 539,
+      ".msa": 344,
+      ".msk": 54,
+      ".msa~": 3
+    },
+    "root": {
+      ".msm": 9,
+      ".txt": 5,
+      ".py": 74
+    }
+  },
+  "armorAssetMatches": [
+    "PC\\ymir work\\pc\\assassin\\assasin_capoeira1.dds",
+    "PC\\ymir work\\pc\\assassin\\assasin_capoeira1.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_1-1_tanma_a.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_1-2_geukseom_a.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_1-3_dahong_a.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_2-1_biyeong_a.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_2-2_yeongrin_a.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_2-3_jeoksal_a.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_3-1_yonga_a.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_4-1.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_4-1.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_4-2.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_4_2.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_5_1.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_5_1.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_assasin1.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_assasin1.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_assasin2.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_assassin3.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_bihyeon.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_bihyeon.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_biyeong.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_biyeong.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_blacksnake1.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_blacksnake1.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_boxing1_brazil.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_boxing1_france.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_boxing1_germany.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_boxing1_germany.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_boxing1_italy.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_boxing1_london.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_boxing1_poland.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_boxing1_romania.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_boxing1_spain.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_boxing1_turkey.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_chipao1_l.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_chipao1_l_01.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_chipao1_l_02.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_costume1.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_dahong.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_deer1.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_deer1.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_fencing1_brazil.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_fencing1_france.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_fencing1_germany.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_fencing1_germany.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_fencing1_italy.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_fencing1_london.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_fencing1_poland.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_fencing1_romania.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_fencing1_spain.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_fencing1_turkey.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_geukseom.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_halloween festival1.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_halloween1.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_halloween1.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_halloween2.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_halloween2.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_halloween_zombie1.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_jeoksal.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_lord.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_marry_01.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_marry_01.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_novice.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_novice_green.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_novice_red.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_pwahuang1.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_pwahuang1.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_queen01.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_rabbit1.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_rabbit1.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_rabbit1_black.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_rabbit1_blue.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_rabbit1_green.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_rabbit1_pink.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_salpung.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_salpung_a.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_salsa1.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_salsa1.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_samurai1.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_samurai1.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_santa1_black.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_santa1_black.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_santa1_green.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_santa1_red.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_snow1.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_snow1.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_snow_santa1.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_snow_santa1.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_soccer1_brazil.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_soccer1_france.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_soccer1_germany.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_soccer1_germany.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_soccer1_italy.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_soccer1_london.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_soccer1_poland.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_soccer1_romania.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_soccer1_spain.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_soccer1_turkey.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_springwear1.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_springwear1.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_tailcoat1.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_tailcoat1.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_tanma.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_tanma.gr2",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa01.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa02.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa03.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa04.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa05.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa06.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa07.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa08.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa09.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa10.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa11.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa12.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa13.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa14.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa15.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa16.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa17.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa18.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa19.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa20.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa21.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa22.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa23.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa24.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa25.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa26.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa27.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa28.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa29.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa30.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa31.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_uefa32.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc01.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc02.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc03.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc04.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc05.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc06.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc07.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc08.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc09.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc10.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc11.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc12.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc13.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc14.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc15.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc16.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc17.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc18.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc19.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc20.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc21.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc22.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc23.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc24.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc25.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc26.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc27.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc28.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc29.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc30.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc31.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_wc32.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_yeongrin.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_yonga.dds",
+    "PC\\ymir work\\pc\\assassin\\assassin_yonga.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_1-1cheongnang_a.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_1-2_nabong_a.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_2-1_miyeon_a.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_2-2_seocheon_a.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_2-3_ilseon_a.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_3-1_cheonryun_a.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_3-2_amyo_a.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_4-1.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_4-1.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_4-2.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_5_1.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_5_1.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_amyo.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_assasin1.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_assassin1.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_assassin2.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_assassin3.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_bihong.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_bihong_a.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_blacksnake1.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_blacksnake1.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_bongsin.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_bongsin.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_boxing1_brazil.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_boxing1_france.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_boxing1_germany.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_boxing1_germany.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_boxing1_italy.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_boxing1_london.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_boxing1_poland.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_boxing1_romania.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_boxing1_spain.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_boxing1_turkey.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_capoeira1.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_capoeira1.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_cheongnang.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_cheongnang.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_cheonryun.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_cheonryun.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_chipao1_l.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_chipao1_l_01.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_chipao1_l_02.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_costume1.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_deer1.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_deer1.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_fencing1_brazil.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_fencing1_france.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_fencing1_germany.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_fencing1_germany.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_fencing1_italy.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_fencing1_london.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_fencing1_poland.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_fencing1_romania.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_fencing1_spain.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_fencing1_turkey.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_halloween festival.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_halloween1.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_halloween1.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_halloween2.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_halloween2.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_halloween_zombie1.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_ilseon.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_lord.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_marry_01.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_miyeom.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_miyeom.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_nabong.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_novice.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_novice_green.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_novice_red.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_pwahuang1.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_pwahuang1.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_queen01.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_rabbit1.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_rabbit1.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_rabbit1_black.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_rabbit1_blue.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_rabbit1_green.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_rabbit1_pink.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_salsa1.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_salsa1.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_samurai1.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_samurai1.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_santa1_black.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_santa1_black.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_santa1_green.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_santa1_red.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_seocheon.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_snow1.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_snow1.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_snow_santa1.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_snow_santa1.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_soccer1_brazil.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_soccer1_france.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_soccer1_germany.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_soccer1_germany.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_soccer1_italy.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_soccer1_london.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_soccer1_poland.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_soccer1_romania.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_soccer1_spain.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_soccer1_turkey.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_springwear1.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_springwear1.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_tailcoat1.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_tailcoat1.gr2",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa01.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa02.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa03.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa04.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa05.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa06.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa07.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa08.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa09.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa10.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa11.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa12.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa13.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa14.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa15.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa16.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa17.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa18.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa19.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa20.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa21.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa22.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa23.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa24.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa25.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa26.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa27.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa28.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa29.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa30.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa31.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_uefa32.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc01.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc02.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc03.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc04.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc05.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc06.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc07.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc08.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc09.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc10.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc11.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc12.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc13.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc14.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc15.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc16.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc17.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc18.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc19.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc20.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc21.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc22.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc23.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc24.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc25.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc26.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc27.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc28.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc29.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc30.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc31.dds",
+    "PC\\ymir work\\pc\\shaman\\shaman_wc32.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_1-1_jinhon copy_a.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_1-2_mageuk_a.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_1-3_biun_a.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_2-1_saryeong_a.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_2-2_eumyang_a.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_2-3_heukbi_a.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_3-1_unra_a.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_4-1.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_4-1.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_4-2.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_5_1.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_5_1.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_assassin1.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_assassin1.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_assassin2.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_assassin3.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_biun.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_blacksnake1.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_blacksnake1.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_boxing1_brazil.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_boxing1_france.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_boxing1_germany.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_boxing1_germany.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_boxing1_italy.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_boxing1_london.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_boxing1_poland.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_boxing1_romania.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_boxing1_spain.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_boxing1_turkey.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_capoeira1.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_capoeira1.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_chipao1_l.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_chipao1_l_01.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_chipao1_l_02.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_costume1.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_deer1.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_deer1.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_eumyang.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_fencing1_brazil.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_fencing1_france.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_fencing1_germany.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_fencing1_germany.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_fencing1_italy.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_fencing1_london.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_fencing1_poland.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_fencing1_romania.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_fencing1_spain.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_fencing1_turkey.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_gwimyeon.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_halloween1.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_halloween1.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_halloween2.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_halloween2.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_halloween_festival_1.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_halloween_zombie1.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_heukbi.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_jinhon.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_jinhon.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_king01.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_lord.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_mageuk.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_marry_01.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_maryeong.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_maryeong.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_maryung_a.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_novice.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_novice_black.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_novice_blue.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_novice_red.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_pwahuang1.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_pwahuang1.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_rabbit1.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_rabbit1.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_rabbit1_black.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_rabbit1_blue.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_rabbit1_green.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_rabbit1_pink.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_salsa1.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_salsa1.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_samurai1.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_samurai1.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_santa1_black.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_santa1_black.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_santa1_green.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_santa1_red.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_saryeong.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_saryeong.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_snow1.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_snow1.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_snow_santa1.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_snow_santa1.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_soccer1_brazil.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_soccer1_france.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_soccer1_germany.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_soccer1_germany.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_soccer1_italy.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_soccer1_london.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_soccer1_poland.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_soccer1_romania.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_soccer1_spain.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_soccer1_turkey.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_springwear1.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_springwear1.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_tailcoat1.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_tailcoat1.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa01.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa02.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa03.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa04.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa05.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa06.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa07.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa08.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa09.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa10.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa11.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa12.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa13.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa14.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa15.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa16.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa17.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa18.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa19.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa20.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa21.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa22.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa23.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa24.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa25.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa26.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa27.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa28.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa29.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa30.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa31.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_uefa32.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_unra.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_unra.gr2",
+    "pc1\\ymir work\\pc\\sura\\sura_wc01.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc02.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc03.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc04.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc05.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc06.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc07.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc08.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc09.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc10.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc11.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc12.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc13.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc14.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc15.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc16.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc17.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc18.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc19.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc20.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc21.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc22.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc23.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc24.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc25.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc26.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc27.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc28.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc29.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc30.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc31.dds",
+    "pc1\\ymir work\\pc\\sura\\sura_wc32.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_4-1.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_4-1.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_4-2.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_4_2.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_5_1.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_5_1.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_assasin1.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_assasin2.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_assassin1.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_assassin3.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_blacksnake1.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_blacksnake1.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_boxing1_brazil.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_boxing1_france.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_boxing1_germany.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_boxing1_germany.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_boxing1_italy.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_boxing1_london.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_boxing1_poland.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_boxing1_romaina.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_boxing1_spain.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_boxing1_turkey.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_capoeira1.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_capoeira1.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_cheongrin.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_cheongrin.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_chipao1_l.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_chipao1_l_01.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_chipao1_l_02.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_costume1.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_deer1.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_deer1.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_fencing1_brazil.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_fencing1_france.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_fencing1_germany.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_fencing1_germany.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_fencing1_italy.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_fencing1_london.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_fencing1_poland.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_fencing1_romania.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_fencing1_spain.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_fencing1_turkey.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_geumrin.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_giryung.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_halloween1.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_halloween1.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_halloween2.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_halloween2.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_halloween_festival1.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_halloween_zombie1.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_jaho.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_jain.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_king01.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_lord.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_marry_01.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_marry_01.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_moryong.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_nahan.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_nahan.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_novice.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_novice_blue.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_novice_red.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_pwahuang1.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_pwahuang1.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_rabbit1.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_rabbit1.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_rabbit1_black.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_rabbit1_blue.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_rabbit1_green.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_rabbit1_pink.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_saja.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_saja.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_salsa1.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_salsa1.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_samurai1.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_samurai1.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_santa1_black.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_santa1_black.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_santa1_green.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_santa1_red.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_snow1.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_snow1.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_snow_santa1.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_snow_santa1.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_soccer1_brazil.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_soccer1_france.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_soccer1_germany.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_soccer1_germany.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_soccer1_italy.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_soccer1_london.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_soccer1_poland.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_soccer1_romania.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_soccer1_spain.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_soccer1_turkey.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_springwear1.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_springwear1.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_tailcoat1.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_tailcoat1.gr2",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa01.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa02.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa03.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa04.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa05.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa06.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa07.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa08.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa09.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa10.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa11.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa12.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa13.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa14.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa15.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa16.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa17.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa18.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa19.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa20.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa21.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa22.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa23.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa24.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa25.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa26.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa27.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa28.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa29.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa30.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa31.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_uefa32.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc01.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc02.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc03.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc04.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc05.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc06.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc07.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc08.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc09.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc10.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc11.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc12.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc13.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc14.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc15.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc16.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc17.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc18.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc19.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc20.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc21.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc22.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc23.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc24.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc25.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc26.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc27.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc28.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc29.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc30.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc31.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_wc32.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_yongsin.dds",
+    "pc1\\ymir work\\pc\\warrior\\warrior_yongsin.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assasin_capoeira1.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assasin_capoeira1.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assasin_fencing1_germany.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assasin_soccer1_germany.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assasin_soccer1_germany.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_4-1.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_4-1.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_4-2.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_5_1.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_5_1.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_assasin1.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_assasin1.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_assasin2.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_assassin3 .dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_bihyeon.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_bihyeon.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_biyeong.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_biyeong.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_blacksnake1.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_blacksnake1.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_boxing1_brazil.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_boxing1_france.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_boxing1_germany.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_boxing1_germany.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_boxing1_italy.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_boxing1_london.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_boxing1_poland.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_boxing1_romania.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_boxing1_spain.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_boxing1_turkey.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_chipao1_l.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_chipao1_l_01.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_chipao1_l_02.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_costume1.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_dahong.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_deer1.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_deer1.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_fencing1_brazil.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_fencing1_france.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_fencing1_germany.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_fencing1_italy.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_fencing1_london.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_fencing1_poland.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_fencing1_romania.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_fencing1_spain.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_fencing1_turkey.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_geukseom.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_halloween1.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_halloween1.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_halloween2.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_halloween2.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_halloween_festival1.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_halloween_zombie1.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_jeoksal.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_lord.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_marry_01.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_marry_01.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_novice.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_novice_green.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_novice_red.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_pwahuang1.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_pwahuang1.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_queen01.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_rabbit1.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_rabbit1.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_rabbit1_black.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_rabbit1_blue.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_rabbit1_green.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_rabbit1_pink.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_salpung.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_salsa1.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_salsa1.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_samurai1.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_samurai1.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_santa1_black.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_santa1_black.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_santa1_green.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_santa1_red.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_snow1.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_snow1.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_snow_santa1.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_snow_santa1.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_soccer1_brazil.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_soccer1_france.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_soccer1_italy.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_soccer1_london.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_soccer1_poland.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_soccer1_romania.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_soccer1_spain.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_soccer1_turkey.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_springwear1.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_springwear1.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_tailcoat1.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_tailcoat1.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_tanma.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_tanma.gr2",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa01.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa02.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa03.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa04.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa05.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa06.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa07.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa08.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa09.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa10.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa11.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa12.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa13.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa14.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa15.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa16.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa17.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa18.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa19.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa20.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa21.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa22.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa23.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa24.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa25.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa26.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa27.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa28.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa29.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa30.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa31.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_uefa32.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc01.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc02.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc03.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc04.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc05.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc06.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc07.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc08.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc09.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc10.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc11.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc12.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc13.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc14.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc15.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc16.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc17.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc18.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc19.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc20.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc21.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc22.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc23.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc24.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc25.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc26.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc27.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc28.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc29.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc30.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc31.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_wc32.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_yeongrin.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_yonga.dds",
+    "pc2\\ymir work\\pc2\\assassin\\assassin_yonga.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_4-1.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_4-1.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_4-2.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_5_1.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_5_1.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_amyo.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_assasin1.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_assassin1.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_assassin2.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_assassin3.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_bihong.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_blacksnake1.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_blacksnake1.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_bongsin.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_bongsin.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_boxing1_brazil.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_boxing1_france.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_boxing1_germany.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_boxing1_germany.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_boxing1_italy.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_boxing1_london.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_boxing1_poland.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_boxing1_romania.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_boxing1_spain.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_boxing1_turkey.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_capoeira1.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_capoeira1.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_cheongnang.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_cheongnang.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_cheonryun.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_cheonryun.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_chipao1_l.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_chipao1_l_01.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_chipao1_l_02.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_costume1.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_deer1.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_deer1.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_fencing1_brazil.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_fencing1_france.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_fencing1_germany.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_fencing1_germany.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_fencing1_italy.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_fencing1_london.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_fencing1_poland.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_fencing1_romania.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_fencing1_spain.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_fencing1_turkey.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_halloween1.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_halloween1.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_halloween2.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_halloween2.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_halloween_festival1.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_halloween_zombie1.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_ilseon.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_lord.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_marry_01.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_marry_01.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_miyeom.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_miyeom.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_nabong.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_novice.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_novice_green.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_novice_red.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_pwahuang1.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_pwahuang1.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_queen01.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_rabbit1.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_rabbit1.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_rabbit1_black.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_rabbit1_blue.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_rabbit1_green.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_rabbit1_pink.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_salsa1.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_salsa1.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_samurai1.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_samurai1.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_santa1_black.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_santa1_black.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_santa1_green.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_santa1_red.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_seocheon.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_snow1.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_snow1.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_snow_santa1.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_snow_santa1.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_soccer1_brazil.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_soccer1_france.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_soccer1_germany.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_soccer1_germany.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_soccer1_italy.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_soccer1_london.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_soccer1_poland.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_soccer1_romania.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_soccer1_spain.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_soccer1_turkey.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_springwear1.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_springwear1.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_tailcoat1.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_tailcoat1.gr2",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa01.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa02.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa03.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa04.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa05.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa06.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa07.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa08.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa09.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa10.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa11.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa12.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa13.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa14.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa15.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa16.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa17.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa18.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa19.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa20.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa21.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa22.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa23.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa24.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa25.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa26.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa27.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa28.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa29.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa30.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa31.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_uefa32.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc01.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc02.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc03.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc04.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc05.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc06.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc07.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc08.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc09.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc10.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc11.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc12.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc13.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc14.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc15.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc16.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc17.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc18.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc19.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc20.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc21.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc22.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc23.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc24.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc25.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc26.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc27.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc28.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc29.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc30.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc31.dds",
+    "pc2\\ymir work\\pc2\\shaman\\shaman_wc32.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_4-1.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_4-1.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_4-2.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_5_1.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_5_1.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_assassin1.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_assassin1.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_assassin2.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_assassin3.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_biun.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_blacksnake1.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_blacksnake1.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_boxing1_brazil.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_boxing1_france.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_boxing1_germany.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_boxing1_germany.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_boxing1_italy.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_boxing1_london.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_boxing1_poland.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_boxing1_romania.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_boxing1_spain.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_boxing1_turkey.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_capoeira1.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_capoeira1.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_chipao1_l.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_chipao1_l_01.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_chipao1_l_02.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_costume1.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_deer1.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_deer1.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_eumyang.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_fencing1_brazil.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_fencing1_france.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_fencing1_germany.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_fencing1_germany.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_fencing1_italy.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_fencing1_london.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_fencing1_poland.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_fencing1_romania.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_fencing1_spain.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_fencing1_turkey.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_gwimyeon.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_halloween festival1.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_halloween1.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_halloween1.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_halloween2.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_halloween2.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_halloween_zombie1.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_heukbi.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_jinhon.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_jinhon.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_king01.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_lord.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_mageuk.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_marry_01.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_marry_01.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_maryeong.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_maryeong.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_novice.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_novice_black.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_novice_blue.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_novice_red.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_pwahuang1.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_pwahuang1.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_rabbit1.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_rabbit1.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_rabbit1_black.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_rabbit1_blue.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_rabbit1_green.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_rabbit1_pink.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_salsa1.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_salsa1.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_samurai1.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_samurai1.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_santa1_black.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_santa1_black.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_santa1_green.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_santa1_red.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_saryeong.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_saryeong.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_snow1.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_snow1.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_snow_santa1.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_snow_santa1.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_soccer1_brazil.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_soccer1_france.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_soccer1_germany.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_soccer1_germany.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_soccer1_italy.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_soccer1_london.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_soccer1_poland.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_soccer1_romania.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_soccer1_spain.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_soccer1_turkey.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_springwear1.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_springwear1.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_tailcoat1.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_tailcoat1.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa01.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa02.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa03.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa04.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa05.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa06.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa07.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa08.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa09.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa10.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa11.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa12.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa13.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa14.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa15.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa16.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa17.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa18.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa19.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa20.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa21.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa22.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa23.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa24.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa25.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa26.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa27.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa28.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa29.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa30.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa31.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_uefa32.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_unra.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_unra.gr2",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc01.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc02.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc03.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc04.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc05.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc06.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc07.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc08.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc09.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc10.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc11.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc12.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc13.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc14.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc15.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc16.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc17.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc18.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc19.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc20.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc21.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc22.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc23.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc24.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc25.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc26.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc27.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc28.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc29.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc30.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc31.dds",
+    "pc3\\ymir work\\pc2\\sura\\sura_wc32.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_4-1.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_4-1.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_4-2.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_5_1.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_5_1.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_assassin1.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_assassin1.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_assassin2.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_assassin3.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_blacksnake1.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_blacksnake1.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_boxing1_brazil.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_boxing1_france.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_boxing1_germany.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_boxing1_germany.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_boxing1_italy.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_boxing1_london.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_boxing1_poland.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_boxing1_romania.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_boxing1_spain.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_boxing1_turkey.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_capoeira1.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_capoeira1.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_cheongrin.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_cheongrin.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_chipao1_l.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_chipao1_l_01.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_chipao1_l_02.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_costume1.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_deer1.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_deer1.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_fencing1_brazil.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_fencing1_france.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_fencing1_germany.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_fencing1_germany.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_fencing1_italy.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_fencing1_london.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_fencing1_poland.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_fencing1_romania.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_fencing1_spain.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_fencing1_turkey.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_geumrin.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_giryung.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_halloween festival1.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_halloween-zombie1.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_halloween1.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_halloween1.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_halloween2.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_halloween2.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_jaho.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_jain.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_king01.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_lord.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_marry_01.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_marry_01.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_moryong.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_nahan.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_nahan.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_novice.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_novice_blue.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_novice_red.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_pwahuang1.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_pwahuang1.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_rabbit1.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_rabbit1.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_rabbit1_black.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_rabbit1_blue.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_rabbit1_green.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_rabbit1_pink.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_saja.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_saja.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_salsa1.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_salsa1.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_samurai1.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_samurai1.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_santa1_black.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_santa1_black.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_santa1_green.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_santa1_red.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_snow1.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_snow1.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_snow_santa1.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_snow_santa1.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_soccer1_brazil.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_soccer1_france.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_soccer1_germany.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_soccer1_germany.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_soccer1_italy.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_soccer1_london.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_soccer1_poland.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_soccer1_romania.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_soccer1_spain.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_soccer1_turkey.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_springwear1.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_springwear1.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_tailcoat1.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_tailcoat1.gr2",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa01.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa02.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa03.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa04.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa05.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa06.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa07.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa08.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa09.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa10.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa11.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa12.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa13.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa14.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa15.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa16.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa17.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa18.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa19.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa20.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa21.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa22.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa23.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa24.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa25.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa26.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa27.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa28.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa29.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa30.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa31.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_uefa32.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc01.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc02.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc03.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc04.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc05.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc06.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc07.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc08.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc09.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc10.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc11.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc12.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc13.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc14.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc15.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc16.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc17.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc18.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc19.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc20.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc21.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc22.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc23.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc24.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc25.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc26.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc27.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc28.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc29.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc30.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc31.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_wc32.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_yongsin.dds",
+    "pc3\\ymir work\\pc2\\warrior\\warrior_yongsin.gr2"
+  ],
+  "models": {
+    "11200-female.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1.001",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_face",
+          "primitives": [
+            {
+              "material": "warrior_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_nahan",
+          "primitives": [
+            {
+              "material": "warrior_nahan",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 84
+    },
+    "11200-male.glb": {
+      "meshes": [
+        {
+          "name": "warrior_hair.001",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_face",
+          "primitives": [
+            {
+              "material": "warrior_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object02",
+          "primitives": [
+            {
+              "material": "warrior_nahan",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object03",
+          "primitives": [
+            {
+              "material": "warrior_nahan",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_Armour",
+          "primitives": [
+            {
+              "material": "warrior_nahan",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 76
+    },
+    "11230-female.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1.001",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_face",
+          "primitives": [
+            {
+              "material": "warrior_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_saja",
+          "primitives": [
+            {
+              "material": "warrior_saja",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_saja.001",
+          "primitives": [
+            {
+              "material": "warrior_saja",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 84
+    },
+    "11230-male.glb": {
+      "meshes": [
+        {
+          "name": "warrior_hair.001",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_face",
+          "primitives": [
+            {
+              "material": "warrior_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object02.001",
+          "primitives": [
+            {
+              "material": "warrior_saja",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object28",
+          "primitives": [
+            {
+              "material": "warrior_saja",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object29",
+          "primitives": [
+            {
+              "material": "warrior_saja",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Plane01",
+          "primitives": [
+            {
+              "material": "warrior_saja",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 76
+    },
+    "11260-female.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1.001",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_cheongrin",
+          "primitives": [
+            {
+              "material": "warrior_cheongrin",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_cheongrin.001",
+          "primitives": [
+            {
+              "material": "warrior_cheongrin",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_face",
+          "primitives": [
+            {
+              "material": "warrior_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 84
+    },
+    "11260-male.glb": {
+      "meshes": [
+        {
+          "name": "warrior_hair.001",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "body.001",
+          "primitives": [
+            {
+              "material": "warrior_cheongrin",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object03.003",
+          "primitives": [
+            {
+              "material": "warrior_cheongrin",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object09.001",
+          "primitives": [
+            {
+              "material": "warrior_cheongrin",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object16.001",
+          "primitives": [
+            {
+              "material": "warrior_cheongrin",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_face",
+          "primitives": [
+            {
+              "material": "warrior_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 76
+    },
+    "11280-female.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1.001",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_face",
+          "primitives": [
+            {
+              "material": "warrior_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_yongsin",
+          "primitives": [
+            {
+              "material": "warrior_yongsin",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_yongsin.001",
+          "primitives": [
+            {
+              "material": "warrior_yongsin",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 84
+    },
+    "11280-male.glb": {
+      "meshes": [
+        {
+          "name": "warrior_hair.001",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_face",
+          "primitives": [
+            {
+              "material": "warrior_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "body",
+          "primitives": [
+            {
+              "material": "warrior_yongsin",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object03.002",
+          "primitives": [
+            {
+              "material": "warrior_yongsin",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object09",
+          "primitives": [
+            {
+              "material": "warrior_yongsin",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object16",
+          "primitives": [
+            {
+              "material": "warrior_yongsin",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 76
+    },
+    "11290-female.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1.001",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_4-1",
+          "primitives": [
+            {
+              "material": "warrior_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_4-1.001",
+          "primitives": [
+            {
+              "material": "warrior_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_face",
+          "primitives": [
+            {
+              "material": "warrior_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 84
+    },
+    "11290-male.glb": {
+      "meshes": [
+        {
+          "name": "warrior_hair.001",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_4-1",
+          "primitives": [
+            {
+              "material": "warrior_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_4-1.001",
+          "primitives": [
+            {
+              "material": "warrior_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_4-1.002",
+          "primitives": [
+            {
+              "material": "warrior_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_4-1.003",
+          "primitives": [
+            {
+              "material": "warrior_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_4-1.004",
+          "primitives": [
+            {
+              "material": "warrior_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_4-1.005",
+          "primitives": [
+            {
+              "material": "warrior_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_4-1.006",
+          "primitives": [
+            {
+              "material": "warrior_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_face",
+          "primitives": [
+            {
+              "material": "warrior_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 76
+    },
+    "11400-female.glb": {
+      "meshes": [
+        {
+          "name": "assassin_face.014",
+          "primitives": [
+            {
+              "material": "assassin_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object02.004",
+          "primitives": [
+            {
+              "material": "assassin_tanma",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_ornament.001",
+          "primitives": [
+            {
+              "material": "assassin_tanma",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_body.002",
+          "primitives": [
+            {
+              "material": "assassin_tanma",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_arm_ornament4.001",
+          "primitives": [
+            {
+              "material": "assassin_tanma",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_arm_ornament3.001",
+          "primitives": [
+            {
+              "material": "assassin_tanma",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_arm_ornament2.001",
+          "primitives": [
+            {
+              "material": "assassin_tanma",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_arm_ornament1.001",
+          "primitives": [
+            {
+              "material": "assassin_tanma",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_hair01.001",
+          "primitives": [
+            {
+              "material": "hair_1_2",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 79
+    },
+    "11400-male.glb": {
+      "meshes": [
+        {
+          "name": "assassin_face",
+          "primitives": [
+            {
+              "material": "assassin_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_tanma",
+          "primitives": [
+            {
+              "material": "assassin_tanma",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_tanma.001",
+          "primitives": [
+            {
+              "material": "assassin_tanma",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 90
+    },
+    "11430-female.glb": {
+      "meshes": [
+        {
+          "name": "Object01.003",
+          "primitives": [
+            {
+              "material": "assassin_biyeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object02.003",
+          "primitives": [
+            {
+              "material": "assassin_biyeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object04.001",
+          "primitives": [
+            {
+              "material": "assassin_biyeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object08.001",
+          "primitives": [
+            {
+              "material": "assassin_biyeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object09.001",
+          "primitives": [
+            {
+              "material": "assassin_biyeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object12.001",
+          "primitives": [
+            {
+              "material": "assassin_biyeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object13.001",
+          "primitives": [
+            {
+              "material": "assassin_biyeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object14.001",
+          "primitives": [
+            {
+              "material": "assassin_biyeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object15.001",
+          "primitives": [
+            {
+              "material": "assassin_biyeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_face.014",
+          "primitives": [
+            {
+              "material": "assassin_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_hair01.001",
+          "primitives": [
+            {
+              "material": "hair_1_2",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 79
+    },
+    "11430-male.glb": {
+      "meshes": [
+        {
+          "name": "assassin_biyeong",
+          "primitives": [
+            {
+              "material": "assassin_biyeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_biyeong.001",
+          "primitives": [
+            {
+              "material": "assassin_biyeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_biyeong.002",
+          "primitives": [
+            {
+              "material": "assassin_biyeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_biyeong.003",
+          "primitives": [
+            {
+              "material": "assassin_biyeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_face",
+          "primitives": [
+            {
+              "material": "assassin_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 90
+    },
+    "11460-female.glb": {
+      "meshes": [
+        {
+          "name": "assassin_face.014",
+          "primitives": [
+            {
+              "material": "assassin_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_body02.002",
+          "primitives": [
+            {
+              "material": "assassin_yonga",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object01",
+          "primitives": [
+            {
+              "material": "assassin_yonga",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_hair01.001",
+          "primitives": [
+            {
+              "material": "hair_1_2",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 79
+    },
+    "11460-male.glb": {
+      "meshes": [
+        {
+          "name": "assassin_face",
+          "primitives": [
+            {
+              "material": "assassin_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_bihyeon.003",
+          "primitives": [
+            {
+              "material": "assassin_yonga",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_bihyeon.004",
+          "primitives": [
+            {
+              "material": "assassin_yonga",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_bihyeon.005",
+          "primitives": [
+            {
+              "material": "assassin_yonga",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 90
+    },
+    "11480-female.glb": {
+      "meshes": [
+        {
+          "name": "assassin_body02.004",
+          "primitives": [
+            {
+              "material": "assassin_bihyeon",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object01.001",
+          "primitives": [
+            {
+              "material": "assassin_bihyeon",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object02ddd01",
+          "primitives": [
+            {
+              "material": "assassin_bihyeon",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_face.014",
+          "primitives": [
+            {
+              "material": "assassin_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_hair01.001",
+          "primitives": [
+            {
+              "material": "hair_1_2",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 79
+    },
+    "11480-male.glb": {
+      "meshes": [
+        {
+          "name": "assassin_bihyeon",
+          "primitives": [
+            {
+              "material": "assassin_bihyeon",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_bihyeon.001",
+          "primitives": [
+            {
+              "material": "assassin_bihyeon",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_bihyeon.002",
+          "primitives": [
+            {
+              "material": "assassin_bihyeon",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_face",
+          "primitives": [
+            {
+              "material": "assassin_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 90
+    },
+    "11490-female.glb": {
+      "meshes": [
+        {
+          "name": "assassin_4-1",
+          "primitives": [
+            {
+              "material": "assassin_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_4-1.001",
+          "primitives": [
+            {
+              "material": "assassin_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_4-1.002",
+          "primitives": [
+            {
+              "material": "assassin_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_face.014",
+          "primitives": [
+            {
+              "material": "assassin_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_hair01.001",
+          "primitives": [
+            {
+              "material": "hair_1_2",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 79
+    },
+    "11490-male.glb": {
+      "meshes": [
+        {
+          "name": "assassin_4-1",
+          "primitives": [
+            {
+              "material": "assassin_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_face",
+          "primitives": [
+            {
+              "material": "assassin_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 90
+    },
+    "11600-female.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_face",
+          "primitives": [
+            {
+              "material": "sura_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_jinhon",
+          "primitives": [
+            {
+              "material": "sura_jinhon",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_jinhon_cloak",
+          "primitives": [
+            {
+              "material": "sura_jinhon_cloak",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 102
+    },
+    "11600-male.glb": {
+      "meshes": [
+        {
+          "name": "sura_hair",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_face",
+          "primitives": [
+            {
+              "material": "sura_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "cloak.003",
+          "primitives": [
+            {
+              "material": "sura_jinhon",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "surabody",
+          "primitives": [
+            {
+              "material": "sura_jinhon",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "armer.001",
+          "primitives": [
+            {
+              "material": "sura_jinhon",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 89
+    },
+    "11630-female.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_face",
+          "primitives": [
+            {
+              "material": "sura_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_saryeong",
+          "primitives": [
+            {
+              "material": "sura_saryeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_saryeong.001",
+          "primitives": [
+            {
+              "material": "sura_saryeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_saryeong_cloak",
+          "primitives": [
+            {
+              "material": "sura_saryeong_cloak",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 102
+    },
+    "11630-male.glb": {
+      "meshes": [
+        {
+          "name": "sura_hair",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_face",
+          "primitives": [
+            {
+              "material": "sura_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object03",
+          "primitives": [
+            {
+              "material": "sura_saryeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object18",
+          "primitives": [
+            {
+              "material": "sura_saryeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object01.005",
+          "primitives": [
+            {
+              "material": "sura_saryeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object02.003",
+          "primitives": [
+            {
+              "material": "sura_saryeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object04.001",
+          "primitives": [
+            {
+              "material": "sura_saryeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "cloak.001",
+          "primitives": [
+            {
+              "material": "sura_saryeong_cloak",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 89
+    },
+    "11660-female.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_face",
+          "primitives": [
+            {
+              "material": "sura_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_unra.001",
+          "primitives": [
+            {
+              "material": "sura_unra",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_unra_cloak",
+          "primitives": [
+            {
+              "material": "sura_unra_cloak",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 102
+    },
+    "11660-male.glb": {
+      "meshes": [
+        {
+          "name": "sura_hair",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_face",
+          "primitives": [
+            {
+              "material": "sura_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object07.001",
+          "primitives": [
+            {
+              "material": "sura_unra",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "cloak",
+          "primitives": [
+            {
+              "material": "sura_unra_cloak",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 89
+    },
+    "11680-female.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_face",
+          "primitives": [
+            {
+              "material": "sura_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_unra",
+          "primitives": [
+            {
+              "material": "sura_maryeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 102
+    },
+    "11680-male.glb": {
+      "meshes": [
+        {
+          "name": "sura_hair",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_face",
+          "primitives": [
+            {
+              "material": "sura_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object07",
+          "primitives": [
+            {
+              "material": "sura_maryeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object01.004",
+          "primitives": [
+            {
+              "material": "sura_maryeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object08.003",
+          "primitives": [
+            {
+              "material": "sura_maryeong",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 89
+    },
+    "11690-female.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_4-1",
+          "primitives": [
+            {
+              "material": "sura_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_4-1.001",
+          "primitives": [
+            {
+              "material": "sura_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_4-1.002",
+          "primitives": [
+            {
+              "material": "sura_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_face",
+          "primitives": [
+            {
+              "material": "sura_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 102
+    },
+    "11690-male.glb": {
+      "meshes": [
+        {
+          "name": "sura_hair",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_4-1",
+          "primitives": [
+            {
+              "material": "sura_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_4-1.001",
+          "primitives": [
+            {
+              "material": "sura_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_face",
+          "primitives": [
+            {
+              "material": "sura_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 89
+    },
+    "11800-female.glb": {
+      "meshes": [
+        {
+          "name": "Object02",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object02fd",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object04",
+          "primitives": [
+            {
+              "material": "shaman_cheongnang",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_face.002",
+          "primitives": [
+            {
+              "material": "shaman_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 93
+    },
+    "11800-male.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_cheongnang",
+          "primitives": [
+            {
+              "material": "shaman_cheongnang",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_cheongnang.001",
+          "primitives": [
+            {
+              "material": "shaman_cheongnang",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_face",
+          "primitives": [
+            {
+              "material": "shaman_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 100
+    },
+    "11830-female.glb": {
+      "meshes": [
+        {
+          "name": "Object02",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object02fd",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_face.002",
+          "primitives": [
+            {
+              "material": "shaman_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object03.001",
+          "primitives": [
+            {
+              "material": "shaman_miyeom",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object05.003",
+          "primitives": [
+            {
+              "material": "shaman_miyeom",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 93
+    },
+    "11830-male.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_face",
+          "primitives": [
+            {
+              "material": "shaman_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_miyeom",
+          "primitives": [
+            {
+              "material": "shaman_miyeom",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_miyeom.001",
+          "primitives": [
+            {
+              "material": "shaman_miyeom",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 100
+    },
+    "11860-female.glb": {
+      "meshes": [
+        {
+          "name": "Object02",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object02fd",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object05.001",
+          "primitives": [
+            {
+              "material": "shaman_cheonryun",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_face.002",
+          "primitives": [
+            {
+              "material": "shaman_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 93
+    },
+    "11860-male.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_cheonryun",
+          "primitives": [
+            {
+              "material": "shaman_cheonryun",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_cheonryun.001",
+          "primitives": [
+            {
+              "material": "shaman_cheonryun",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_cheonryun.002",
+          "primitives": [
+            {
+              "material": "shaman_cheonryun",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_face",
+          "primitives": [
+            {
+              "material": "shaman_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 100
+    },
+    "11880-female.glb": {
+      "meshes": [
+        {
+          "name": "Object02",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object02fd",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object05",
+          "primitives": [
+            {
+              "material": "shaman_bongsin",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_face.002",
+          "primitives": [
+            {
+              "material": "shaman_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 93
+    },
+    "11890-female.glb": {
+      "meshes": [
+        {
+          "name": "Object02",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "Object02fd",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_4-1",
+          "primitives": [
+            {
+              "material": "shaman_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_4-1.001",
+          "primitives": [
+            {
+              "material": "shaman_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_4-1.002",
+          "primitives": [
+            {
+              "material": "shaman_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_face.002",
+          "primitives": [
+            {
+              "material": "shaman_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 93
+    },
+    "11890-male.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_4-1",
+          "primitives": [
+            {
+              "material": "shaman_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_4-1.001",
+          "primitives": [
+            {
+              "material": "shaman_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_4-1.002",
+          "primitives": [
+            {
+              "material": "shaman_4_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_face",
+          "primitives": [
+            {
+              "material": "shaman_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 100
+    },
+    "drakan_female-sura_5_1.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_5_1",
+          "primitives": [
+            {
+              "material": "sura_5_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_face",
+          "primitives": [
+            {
+              "material": "sura_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 102
+    },
+    "drakan_female-sura_king01.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_face",
+          "primitives": [
+            {
+              "material": "sura_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_king01",
+          "primitives": [
+            {
+              "material": "sura_king01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_king01.001",
+          "primitives": [
+            {
+              "material": "sura_king01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_king01_cloak",
+          "primitives": [
+            {
+              "material": "sura_king01_cloak",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 102
+    },
+    "drakan_female-sura_marry_01.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_face",
+          "primitives": [
+            {
+              "material": "sura_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_w_marry_01",
+          "primitives": [
+            {
+              "material": "sura_marry_01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 102
+    },
+    "drakan_male-sura_5_1.glb": {
+      "meshes": [
+        {
+          "name": "sura_hair",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_5_01",
+          "primitives": [
+            {
+              "material": "sura_5_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_face",
+          "primitives": [
+            {
+              "material": "sura_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 89
+    },
+    "drakan_male-sura_king01.glb": {
+      "meshes": [
+        {
+          "name": "sura_hair",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_face",
+          "primitives": [
+            {
+              "material": "sura_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_aromor",
+          "primitives": [
+            {
+              "material": "sura_king01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_body",
+          "primitives": [
+            {
+              "material": "sura_king01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_leg",
+          "primitives": [
+            {
+              "material": "sura_king01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "sura_cloak",
+          "primitives": [
+            {
+              "material": "sura_king01_cloak",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 89
+    },
+    "mag_female-shaman_5_1.glb": {
+      "meshes": [
+        {
+          "name": "Object02",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_5_1",
+          "primitives": [
+            {
+              "material": "shaman_5_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_face.002",
+          "primitives": [
+            {
+              "material": "shaman_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 93
+    },
+    "mag_female-shaman_queen01.glb": {
+      "meshes": [
+        {
+          "name": "Object02",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_face.002",
+          "primitives": [
+            {
+              "material": "shaman_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "smdimport001",
+          "primitives": [
+            {
+              "material": "shaman_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            },
+            {
+              "material": "shaman_queen01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 93
+    },
+    "mag_male-shaman_5_1.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_5_1",
+          "primitives": [
+            {
+              "material": "shaman_5_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_face",
+          "primitives": [
+            {
+              "material": "shaman_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 100
+    },
+    "mag_male-shaman_marry_01.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_face",
+          "primitives": [
+            {
+              "material": "shaman_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_marry_01",
+          "primitives": [
+            {
+              "material": "shaman_marry_01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 100
+    },
+    "mag_male-shaman_queen01.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_face",
+          "primitives": [
+            {
+              "material": "shaman_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_queen01",
+          "primitives": [
+            {
+              "material": "shaman_queen01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_queen01.001",
+          "primitives": [
+            {
+              "material": "shaman_queen01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_queen01.002",
+          "primitives": [
+            {
+              "material": "shaman_queen01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_queen01.003",
+          "primitives": [
+            {
+              "material": "shaman_queen01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "shaman_queen01.004",
+          "primitives": [
+            {
+              "material": "shaman_queen01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 100
+    },
+    "ninja_female-assassin_5_1.glb": {
+      "meshes": [
+        {
+          "name": "assassin_5_1",
+          "primitives": [
+            {
+              "material": "assassin_5_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_face.014",
+          "primitives": [
+            {
+              "material": "assassin_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_hair01.001",
+          "primitives": [
+            {
+              "material": "hair_1_2",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 79
+    },
+    "ninja_female-assassin_marry_01.glb": {
+      "meshes": [
+        {
+          "name": "assassin_face.014",
+          "primitives": [
+            {
+              "material": "assassin_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_body02.001",
+          "primitives": [
+            {
+              "material": "assassin_marry_01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_hair01.001",
+          "primitives": [
+            {
+              "material": "hair_1_2",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 79
+    },
+    "ninja_female-assassin_queen01.glb": {
+      "meshes": [
+        {
+          "name": "assassin_face.014",
+          "primitives": [
+            {
+              "material": "assassin_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_queen01",
+          "primitives": [
+            {
+              "material": "assassin_queen01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_queen01.001",
+          "primitives": [
+            {
+              "material": "assassin_queen01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_queen01.002",
+          "primitives": [
+            {
+              "material": "assassin_queen01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_hair01.001",
+          "primitives": [
+            {
+              "material": "hair_1_2",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 79
+    },
+    "ninja_male-assassin_5_1.glb": {
+      "meshes": [
+        {
+          "name": "assassin_5_1",
+          "primitives": [
+            {
+              "material": "assassin_5_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_face",
+          "primitives": [
+            {
+              "material": "assassin_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 90
+    },
+    "ninja_male-assassin_marry_01.glb": {
+      "meshes": [
+        {
+          "name": "assassin_face",
+          "primitives": [
+            {
+              "material": "assassin_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_marry_01",
+          "primitives": [
+            {
+              "material": "assassin_marry_01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 90
+    },
+    "ninja_male-assassin_queen01.glb": {
+      "meshes": [
+        {
+          "name": "assassin_face",
+          "primitives": [
+            {
+              "material": "assassin_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_queen01",
+          "primitives": [
+            {
+              "material": "assassin_queen01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_queen01.001",
+          "primitives": [
+            {
+              "material": "assassin_queen01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_queen01.002",
+          "primitives": [
+            {
+              "material": "assassin_queen01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_queen01.003",
+          "primitives": [
+            {
+              "material": "assassin_queen01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "assassin_queen01.004",
+          "primitives": [
+            {
+              "material": "assassin_queen01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "hair_1_1",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 90
+    },
+    "warrior_female-warrior_5_1.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1.001",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_5_1",
+          "primitives": [
+            {
+              "material": "warrior_5_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_face",
+          "primitives": [
+            {
+              "material": "warrior_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 84
+    },
+    "warrior_female-warrior_king01.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1.001",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_face",
+          "primitives": [
+            {
+              "material": "warrior_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_king01",
+          "primitives": [
+            {
+              "material": "warrior_king01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_king01.001",
+          "primitives": [
+            {
+              "material": "warrior_king01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_king01.002",
+          "primitives": [
+            {
+              "material": "warrior_king01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_king01.003",
+          "primitives": [
+            {
+              "material": "warrior_king01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 84
+    },
+    "warrior_female-warrior_marry_01.glb": {
+      "meshes": [
+        {
+          "name": "hair_1_1.001",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_face",
+          "primitives": [
+            {
+              "material": "warrior_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_marry_01",
+          "primitives": [
+            {
+              "material": "warrior_marry_01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 84
+    },
+    "warrior_male-warrior_5_1.glb": {
+      "meshes": [
+        {
+          "name": "warrior_hair.001",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_5_1",
+          "primitives": [
+            {
+              "material": "warrior_5_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_face",
+          "primitives": [
+            {
+              "material": "warrior_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 76
+    },
+    "warrior_male-warrior_king01.glb": {
+      "meshes": [
+        {
+          "name": "warrior_hair.001",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_face",
+          "primitives": [
+            {
+              "material": "warrior_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_king01",
+          "primitives": [
+            {
+              "material": "warrior_king01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_king01.001",
+          "primitives": [
+            {
+              "material": "warrior_king01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_king01.002",
+          "primitives": [
+            {
+              "material": "warrior_king01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 76
+    },
+    "warrior_male-warrior_marry_01.glb": {
+      "meshes": [
+        {
+          "name": "warrior_hair.001",
+          "primitives": [
+            {
+              "material": "hair_1_1",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "warrior_face",
+          "primitives": [
+            {
+              "material": "warrior_face",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        },
+        {
+          "name": "man_com",
+          "primitives": [
+            {
+              "material": "warrior_marry_01",
+              "uv0": true,
+              "uvMin": null,
+              "uvMax": null
+            }
+          ]
+        }
+      ],
+      "jointCount": 76
+    }
+  }
+}

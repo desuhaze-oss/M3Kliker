@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121216">
+  <title>Vesperfall — Kroniki Królestw</title>
+  <link rel="stylesheet" href="src/style.css">
+  <script type="importmap">
+    {"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}
+  </script>
+  <script type="module" src="src/model-viewer.js"></script>
+  <script defer src="src/models.js"></script>
+  <script defer src="src/art.js"></script>
+  <script defer src="src/progression.js"></script>
+  <script defer src="src/skills.js"></script>
+  <script defer src="src/armor-model-files.js"></script>
+  <script defer src="src/armor-models.js"></script>
+  <script defer src="src/icon-catalog.js"></script>
+  <script defer src="src/refinement.js"></script>
+  <script defer src="src/equipment.js"></script>
+  <script defer src="src/equipment-ui.js"></script>
+  <script defer src="src/refinement-ui.js"></script>
+  <script defer src="src/singleplayer.js"></script>
+  <script defer src="src/exp-areas.js"></script>
+  <script defer src="src/idle-engine.js"></script>
+  <script defer src="src/sandbox.js"></script>
+  <script defer src="src/idle-ui.js"></script>
+  <script defer src="src/m1-map-ui.js"></script>
+  <script defer src="src/location-art-data.js"></script>
+  <script defer src="src/locations-ui.js"></script>
+  <script defer src="src/singleplayer-boot.js"></script>
+  <script defer src="src/world.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" id="brand" aria-label="Vesperfall, ekran główny">
+        <span class="brand-mark" aria-hidden="true">✧</span>
+        <span><strong>VESPERFALL</strong><small>KRONIKI KRÓLESTW</small></span>
+      </a>
+      <div class="top-status"><span class="status-dot"></span> <span id="storage-status">SINGLEPLAYER</span> <span class="version">v0.1</span></div>
+    </header>
+    <main id="app" aria-live="polite"></main>
+    <footer class="footer"><span>VESPERFALL <b>✧</b> KRONIKI KRÓLESTW</span><span>Prototyp · Etap I</span></footer>
+  </div>
+</body>
+</html>
+
+
+
+

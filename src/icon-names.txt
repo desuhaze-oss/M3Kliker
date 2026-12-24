@@ -1,0 +1,134 @@
+11200|1|Zbroja Nahan
+11210|9|Żelazna Zbr. Płyt.
+11220|18|Zbr. Płyt. Tygrysa
+11230|26|Lwia Zbroja Płytowa
+11240|34|Śmiert. Zbroja Płytowa
+11250|42|Smocza Zbroja Płytowa
+11260|48|Zbroja Płytowa Z Łusek
+11270|54|Złota Zbroja Płytowa
+11280|61|Zbroja Boga Smoków
+11290|66|Zbroja Z Czarnej Stali
+11400|1|Zbroja Tanma
+11410|9|Kremowe Ubranie
+11420|18|Czerwone Ubranie
+11430|26|Czer. Ubranie Mrówki
+11440|34|Ubranie Lwiej Mrówki
+11450|42|Ubranie Zabójcy
+11460|48|Ubranie Młodego Smoka
+11470|54|Ubranie Zabój. Wiatru
+11480|61|Ubranie Fuksyjne
+11490|66|Ubranie Czarn. Wiatru
+11600|1|Zbroja Jinhon
+11610|9|Burzowa Zbroj. Płyt.
+11620|18|Nieszczęsna Zbr. Płyt.
+11630|26|Upiorna Zbroja Płyt.
+11640|34|Zbroja Płyt. Yin-Yang
+11650|42|Mistyczna Zbroja Płyt.
+11660|48|Mglista Zbroja Płyt.
+11670|54|Zbroja Twarzy Ducha
+11680|61|Duchowa Zbroja Płyt.
+11690|66|Zbr. Płyt. Czar. Magii
+11800|1|Zbroja Chung
+11810|9|Turkusowa Szata
+11820|18|Różowa Szata
+11830|26|Miłosna Szata
+11840|34|Szata Zach. Nieba
+11850|42|Szata Słońca
+11860|48|Szata Moralności
+11870|54|Szata Pomarań. Kota
+11880|61|Szata Baronów
+11890|66|Czarna Szata
+11901|25|Smoking
+11902|25|Smoking
+11903|25|Suknia Ślubna
+11971|50|Zbroja Hwang
+11972|50|Czerw. Zbroja Hwang
+11973|50|Zbroja Zin-Hwang
+11974|50|Zbroja Sang-Hwang
+12010|80|Zbroja Płytowa Aury
+12020|80|Zbroja Z Nieb. Stali
+12030|80|Ubranie Nieb. Smoka
+12040|80|Szata Smoka
+12200|1|Tradycyjny Hełm
+12220|21|Żelazny Hełm
+12240|41|Upiorna Maska
+12260|60|Maska Strachu
+12280|80|Hełm Mistrza Wojny
+12340|1|Skórzana Maska
+12360|21|Maska Kolcza
+12380|41|Stalowa Maska
+12390|60|Orkowy Kaptur
+12400|80|Magiczny Hełm
+12480|1|Krwawy Hełm
+12500|21|Wyzywający Hełm
+12520|41|Zamkowy Hełm
+12530|60|Rogowy Hełm
+12540|80|Pajęczy Kaptur
+12620|1|Czapka Mnicha
+12640|21|Czapka Feniksa
+12660|41|Świetlista Czapka
+12670|60|Kapelusz Kardynała
+12680|80|Kapelusz Duszy
+13000|1|Bojowa Tarcza
+13020|21|Pięciokątna Tarcza
+13021|21|Pięciokątna Tarcza
+13040|41|Czarna Okrągła Tarcza
+13060|61|Sokola Tarcza
+13080|61|Tarcza Tygrysa
+13100|61|Lwia Tarcza
+13120|61|Tarcza Smoka
+13140|81|Tarcza Tytanów
+13160|61|Tarcza Trzech Władców
+15000|1|Skórzane Buty
+15020|9|Bambusowe Buty
+15040|17|Drewniane Buty
+15060|23|Buty Wyszywane Złotem
+15080|29|Skórzane Kozaki
+15100|34|Złote Buty
+15120|39|Buty Z Brązu
+15140|43|Jadeitowe Buty
+15160|47|Ekstazyjne Buty
+15180|51|Deszczowe Buty
+15200|55|Buty Feniksa
+15220|59|Buty Ognistego Ptaka
+15240|1|Buty Ze Skóry Smoka
+15370|65|Buty Euforii
+15390|65|Kozaki Glorii
+15410|65|Buty Qilina
+15430|65|Buty Zimorodka
+16000|1|Drewniany Naszyjnik
+16020|8|Miedziany Naszyjnik
+16040|15|Srebrny Naszyjnik
+16060|22|Złoty Naszyjnik
+16080|28|Jadeitowy Naszyjnik
+16100|33|Ebonitowy Naszyjnik
+16120|38|Perłowy Naszyjnik
+16140|42|Naszyj. Z Biał. Złota
+16160|46|Kryształowy Naszyjnik
+16180|50|Ametystowy Naszyjnik
+16200|54|Naszyj. Z Niebiań.Łez
+16220|60|Naszyjnik Krysz. Duszy
+16500|85|Rubinowy Naszyjnik
+16520|90|Granatowy Naszyjnik
+16540|95|Szmaragdowy Naszyjnik
+16560|100|Szafirowy Naszyjnik
+16570|95|Naszyjnik z Turmalinu
+17000|1|Drewniane Kolczyki
+17020|8|Miedziane Kolczyki
+17040|15|Srebrne Kolczyki
+17060|22|Złote Kolczyki
+17080|28|Jadeitowe Kolczyki
+17100|33|Ebonitowe Kolczyki
+17120|38|Perłowe Kolczyki
+17140|42|Kolczyki Z Biał. Złota
+17160|46|Kryształowe Kolczyki
+17180|50|Ametystowe Kolczyki
+17200|54|Kolczyki Z Niebiań.Łez
+17220|62|Kolczyki Krysz. Duszy
+17500|85|Rubinowe Kolczyki
+17520|90|Granatowe Kolczyki
+17540|95|Szmaragdowe Kolczyki
+20000|90|Pancerz Diabel. Rogu
+20250|90|Szata Smoczego Jeźdźca
+20500|90|Pancerz Kościopłytowy
+20750|90|Złote Ubranie

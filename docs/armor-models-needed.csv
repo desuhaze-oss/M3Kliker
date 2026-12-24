@@ -1,0 +1,105 @@
+﻿ID;Nazwa;Poziom;Klasa;Plec;Stan;Plik GLB
+11200;Zbroja Nahan;1;Wojownik;Mężczyzna;Gotowy;11200-male.glb
+11200;Zbroja Nahan;1;Wojownik;Kobieta;Gotowy;11200-female.glb
+11210;Żelazna Zbr. Płyt.;9;Wojownik;Mężczyzna;Potrzebny;
+11210;Żelazna Zbr. Płyt.;9;Wojownik;Kobieta;Potrzebny;
+11220;Zbr. Płyt. Tygrysa;18;Wojownik;Mężczyzna;Potrzebny;
+11220;Zbr. Płyt. Tygrysa;18;Wojownik;Kobieta;Potrzebny;
+11230;Lwia Zbroja Płytowa;26;Wojownik;Mężczyzna;Gotowy;11230-male.glb
+11230;Lwia Zbroja Płytowa;26;Wojownik;Kobieta;Gotowy;11230-female.glb
+11240;Śmiert. Zbroja Płytowa;34;Wojownik;Mężczyzna;Potrzebny;
+11240;Śmiert. Zbroja Płytowa;34;Wojownik;Kobieta;Potrzebny;
+11250;Smocza Zbroja Płytowa;42;Wojownik;Mężczyzna;Potrzebny;
+11250;Smocza Zbroja Płytowa;42;Wojownik;Kobieta;Potrzebny;
+11260;Zbroja Płytowa Z Łusek;48;Wojownik;Mężczyzna;Gotowy;11260-male.glb
+11260;Zbroja Płytowa Z Łusek;48;Wojownik;Kobieta;Gotowy;11260-female.glb
+11270;Złota Zbroja Płytowa;54;Wojownik;Mężczyzna;Potrzebny;
+11270;Złota Zbroja Płytowa;54;Wojownik;Kobieta;Potrzebny;
+11280;Zbroja Boga Smoków;61;Wojownik;Mężczyzna;Gotowy;11280-male.glb
+11280;Zbroja Boga Smoków;61;Wojownik;Kobieta;Gotowy;11280-female.glb
+11290;Zbroja Z Czarnej Stali;66;Wojownik;Mężczyzna;Gotowy;11290-male.glb
+11290;Zbroja Z Czarnej Stali;66;Wojownik;Kobieta;Gotowy;11290-female.glb
+11971;Zbroja Hwang;50;Wojownik;Mężczyzna;Potrzebny;
+11971;Zbroja Hwang;50;Wojownik;Kobieta;Potrzebny;
+12020;Zbroja Z Nieb. Stali;80;Wojownik;Mężczyzna;Potrzebny;
+12020;Zbroja Z Nieb. Stali;80;Wojownik;Kobieta;Potrzebny;
+20000;Pancerz Diabel. Rogu;90;Wojownik;Mężczyzna;Potrzebny;
+20000;Pancerz Diabel. Rogu;90;Wojownik;Kobieta;Potrzebny;
+11400;Zbroja Tanma;1;Ninja;Mężczyzna;Gotowy;11400-male.glb
+11400;Zbroja Tanma;1;Ninja;Kobieta;Gotowy;11400-female.glb
+11410;Kremowe Ubranie;9;Ninja;Mężczyzna;Potrzebny;
+11410;Kremowe Ubranie;9;Ninja;Kobieta;Potrzebny;
+11420;Czerwone Ubranie;18;Ninja;Mężczyzna;Potrzebny;
+11420;Czerwone Ubranie;18;Ninja;Kobieta;Potrzebny;
+11430;Czer. Ubranie Mrówki;26;Ninja;Mężczyzna;Gotowy;11430-male.glb
+11430;Czer. Ubranie Mrówki;26;Ninja;Kobieta;Gotowy;11430-female.glb
+11440;Ubranie Lwiej Mrówki;34;Ninja;Mężczyzna;Potrzebny;
+11440;Ubranie Lwiej Mrówki;34;Ninja;Kobieta;Potrzebny;
+11450;Ubranie Zabójcy;42;Ninja;Mężczyzna;Potrzebny;
+11450;Ubranie Zabójcy;42;Ninja;Kobieta;Potrzebny;
+11460;Ubranie Młodego Smoka;48;Ninja;Mężczyzna;Gotowy;11460-male.glb
+11460;Ubranie Młodego Smoka;48;Ninja;Kobieta;Gotowy;11460-female.glb
+11470;Ubranie Zabój. Wiatru;54;Ninja;Mężczyzna;Potrzebny;
+11470;Ubranie Zabój. Wiatru;54;Ninja;Kobieta;Potrzebny;
+11480;Ubranie Fuksyjne;61;Ninja;Mężczyzna;Gotowy;11480-male.glb
+11480;Ubranie Fuksyjne;61;Ninja;Kobieta;Gotowy;11480-female.glb
+11490;Ubranie Czarn. Wiatru;66;Ninja;Mężczyzna;Gotowy;11490-male.glb
+11490;Ubranie Czarn. Wiatru;66;Ninja;Kobieta;Gotowy;11490-female.glb
+11972;Czerw. Zbroja Hwang;50;Ninja;Mężczyzna;Potrzebny;
+11972;Czerw. Zbroja Hwang;50;Ninja;Kobieta;Potrzebny;
+12030;Ubranie Nieb. Smoka;80;Ninja;Mężczyzna;Potrzebny;
+12030;Ubranie Nieb. Smoka;80;Ninja;Kobieta;Potrzebny;
+20250;Szata Smoczego Jeźdźca;90;Ninja;Mężczyzna;Potrzebny;
+20250;Szata Smoczego Jeźdźca;90;Ninja;Kobieta;Potrzebny;
+11600;Zbroja Jinhon;1;Drakan;Mężczyzna;Gotowy;11600-male.glb
+11600;Zbroja Jinhon;1;Drakan;Kobieta;Gotowy;11600-female.glb
+11610;Burzowa Zbroj. Płyt.;9;Drakan;Mężczyzna;Potrzebny;
+11610;Burzowa Zbroj. Płyt.;9;Drakan;Kobieta;Potrzebny;
+11620;Nieszczęsna Zbr. Płyt.;18;Drakan;Mężczyzna;Potrzebny;
+11620;Nieszczęsna Zbr. Płyt.;18;Drakan;Kobieta;Potrzebny;
+11630;Upiorna Zbroja Płyt.;26;Drakan;Mężczyzna;Gotowy;11630-male.glb
+11630;Upiorna Zbroja Płyt.;26;Drakan;Kobieta;Gotowy;11630-female.glb
+11640;Zbroja Płyt. Yin-Yang;34;Drakan;Mężczyzna;Potrzebny;
+11640;Zbroja Płyt. Yin-Yang;34;Drakan;Kobieta;Potrzebny;
+11650;Mistyczna Zbroja Płyt.;42;Drakan;Mężczyzna;Potrzebny;
+11650;Mistyczna Zbroja Płyt.;42;Drakan;Kobieta;Potrzebny;
+11660;Mglista Zbroja Płyt.;48;Drakan;Mężczyzna;Gotowy;11660-male.glb
+11660;Mglista Zbroja Płyt.;48;Drakan;Kobieta;Gotowy;11660-female.glb
+11670;Zbroja Twarzy Ducha;54;Drakan;Mężczyzna;Potrzebny;
+11670;Zbroja Twarzy Ducha;54;Drakan;Kobieta;Potrzebny;
+11680;Duchowa Zbroja Płyt.;61;Drakan;Mężczyzna;Gotowy;11680-male.glb
+11680;Duchowa Zbroja Płyt.;61;Drakan;Kobieta;Gotowy;11680-female.glb
+11690;Zbr. Płyt. Czar. Magii;66;Drakan;Mężczyzna;Gotowy;11690-male.glb
+11690;Zbr. Płyt. Czar. Magii;66;Drakan;Kobieta;Gotowy;11690-female.glb
+11973;Zbroja Zin-Hwang;50;Drakan;Mężczyzna;Potrzebny;
+11973;Zbroja Zin-Hwang;50;Drakan;Kobieta;Potrzebny;
+12010;Zbroja Płytowa Aury;80;Drakan;Mężczyzna;Potrzebny;
+12010;Zbroja Płytowa Aury;80;Drakan;Kobieta;Potrzebny;
+20750;Złote Ubranie;90;Drakan;Mężczyzna;Potrzebny;
+20750;Złote Ubranie;90;Drakan;Kobieta;Potrzebny;
+11800;Zbroja Chung;1;Mag;Mężczyzna;Gotowy;11800-male.glb
+11800;Zbroja Chung;1;Mag;Kobieta;Gotowy;11800-female.glb
+11810;Turkusowa Szata;9;Mag;Mężczyzna;Potrzebny;
+11810;Turkusowa Szata;9;Mag;Kobieta;Potrzebny;
+11820;Różowa Szata;18;Mag;Mężczyzna;Potrzebny;
+11820;Różowa Szata;18;Mag;Kobieta;Potrzebny;
+11830;Miłosna Szata;26;Mag;Mężczyzna;Gotowy;11830-male.glb
+11830;Miłosna Szata;26;Mag;Kobieta;Gotowy;11830-female.glb
+11840;Szata Zach. Nieba;34;Mag;Mężczyzna;Potrzebny;
+11840;Szata Zach. Nieba;34;Mag;Kobieta;Potrzebny;
+11850;Szata Słońca;42;Mag;Mężczyzna;Potrzebny;
+11850;Szata Słońca;42;Mag;Kobieta;Potrzebny;
+11860;Szata Moralności;48;Mag;Mężczyzna;Gotowy;11860-male.glb
+11860;Szata Moralności;48;Mag;Kobieta;Gotowy;11860-female.glb
+11870;Szata Pomarań. Kota;54;Mag;Mężczyzna;Potrzebny;
+11870;Szata Pomarań. Kota;54;Mag;Kobieta;Potrzebny;
+11880;Szata Baronów;61;Mag;Mężczyzna;Gotowy;11880-male.glb
+11880;Szata Baronów;61;Mag;Kobieta;Gotowy;11880-female.glb
+11890;Czarna Szata;66;Mag;Mężczyzna;Gotowy;11890-male.glb
+11890;Czarna Szata;66;Mag;Kobieta;Gotowy;11890-female.glb
+11974;Zbroja Sang-Hwang;50;Mag;Mężczyzna;Potrzebny;
+11974;Zbroja Sang-Hwang;50;Mag;Kobieta;Potrzebny;
+12040;Szata Smoka;80;Mag;Mężczyzna;Potrzebny;
+12040;Szata Smoka;80;Mag;Kobieta;Potrzebny;
+20500;Pancerz Kościopłytowy;90;Mag;Mężczyzna;Potrzebny;
+20500;Pancerz Kościopłytowy;90;Mag;Kobieta;Potrzebny;

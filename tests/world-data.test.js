@@ -1,0 +1,16 @@
+const assert = require('node:assert/strict');
+const idle = require('../src/idle-engine.js');
+const maps = require('../assets/data/maps.json').maps;
+const mobs = require('../assets/data/mobs.json').mobs;
+assert.ok(mobs.every(m => m.level >= 1 && m.level <= 99));
+const ids = new Set(mobs.map(m => m.vnum));
+assert.ok(maps.every(m => m.spawns.every(s => ids.has(s.vnum))));
+idle.configure(maps,mobs);
+const hero = idle.createHero();
+assert.equal(idle.warp(hero,64),true);
+assert.equal(hero.mapIndex,64);
+assert.equal(idle.warp(hero,999999),false);
+for (let i=0;i<100;i++) idle.step(hero);
+assert.ok(Number.isFinite(hero.x));
+assert.ok(idle.sceneSpots(hero).length > 0);
+console.log('Dane świata: OK');

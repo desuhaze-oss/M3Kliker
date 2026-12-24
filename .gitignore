@@ -1,0 +1,31 @@
+# Zainstalowane biblioteki
+node_modules/
+.pnpm-store/
+
+# Pliki konfiguracyjne z hasłami
+.env
+.env.*
+!.env.example
+
+# Pliki tymczasowe
+*.log
+*.tmp
+.cache/
+
+# Pliki kompilacji
+dist/
+build/
+.next/
+coverage/
+
+# Pliki systemowe
+.DS_Store
+Thumbs.db
+
+# Lokalne bazy danych
+*.sqlite
+*.sqlite3
+*.db
+
+# Cache npm
+.npm-cache/
