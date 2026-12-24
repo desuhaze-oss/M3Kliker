@@ -18,6 +18,11 @@ app.put('/api/profile', async (req,res,next) => {
     res.json({storage:await store.save(snapshot)});
   } catch (error) { next(error); }
 });
+// Multiplayer remains disabled unless explicitly enabled after applying migration.
+if (process.env.MULTIPLAYER_ENABLED === 'true') {
+  const {createMultiplayerRouter} = require('./multiplayer.js');
+  app.use('/api/mp',createMultiplayerRouter());
+}
 app.use('/src',express.static(path.join(root,'src')));
 app.use('/assets',express.static(path.join(root,'assets')));
 app.use('/node_modules/three',express.static(path.join(root,'node_modules','three')));

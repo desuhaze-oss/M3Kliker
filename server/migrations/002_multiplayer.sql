@@ -1,0 +1,27 @@
+-- Additive migration only. Existing singleplayer tables are untouched.
+CREATE TABLE IF NOT EXISTS mp_accounts (
+ id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+ username VARCHAR(40) NOT NULL UNIQUE,
+ password_salt CHAR(32) NOT NULL,
+ password_hash CHAR(128) NOT NULL,
+ created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB;
+CREATE TABLE IF NOT EXISTS mp_sessions (
+ token_hash CHAR(64) PRIMARY KEY,
+ account_id BIGINT UNSIGNED NOT NULL,
+ expires_at DATETIME NOT NULL,
+ created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+ INDEX (account_id), INDEX (expires_at),
+ FOREIGN KEY (account_id) REFERENCES mp_accounts(id) ON DELETE CASCADE
+) ENGINE=InnoDB;
+CREATE TABLE IF NOT EXISTS mp_characters (
+ id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+ account_id BIGINT UNSIGNED NOT NULL,
+ name VARCHAR(64) NOT NULL,
+ class_id VARCHAR(24) NOT NULL,
+ snapshot_json LONGTEXT NULL,
+ revision BIGINT UNSIGNED NOT NULL DEFAULT 0,
+ updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+ UNIQUE KEY mp_account_name (account_id,name), INDEX (account_id),
+ FOREIGN KEY (account_id) REFERENCES mp_accounts(id) ON DELETE CASCADE
+) ENGINE=InnoDB;
